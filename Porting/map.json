@@ -55,7 +55,8 @@
       "Sources/SwiftAIAnthropic/AnthropicStreaming.swift",
       "Sources/SwiftAIAnthropic/AnthropicStructuredOutputSchema.swift",
       "Sources/SwiftAIAnthropic/AnthropicThreadAndToolChanges.swift",
-      "Sources/SwiftAIAnthropic/AnthropicToolPreparation.swift"
+      "Sources/SwiftAIAnthropic/AnthropicToolPreparation.swift",
+      "Sources/SwiftAIAnthropic/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIAnthropicTests/AnthropicBatchV4UpstreamTests.swift",

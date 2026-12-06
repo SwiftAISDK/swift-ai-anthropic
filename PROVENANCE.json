@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-anthropic",
-  "version": "1.6.0",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.7.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.4.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Keep later Claude system instructions in place with midConversationSystemMessages on supported models. Preserve cache breakpoints on tool-change-only messages. Without opting in, the first plain system block becomes the top-level prompt. Reviewed npm @ai-sdk/anthropic 4.0.107 to 4.0.111. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Existing Swift selectors and provider option dictionaries remain source-compatible. Set midConversationSystemMessages to true to preserve the prior wire placement when the first plain system instruction appears after conversation. The bounded Fable alias matcher preserves base-model semantics for dated IDs."
+      "id": "weekly-upstream-20261206",
+      "notes": "Replay provider tool calls, web search results and sources from resumed Messages content. Keep original raw events. Upstream evidence reviewed against @ai-sdk/anthropic 4.0.115.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.4.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-anthropic",
   "upstream": [
     {
       "name": "@ai-sdk/anthropic",
-      "reviewedVersion": "4.0.111",
+      "reviewedVersion": "4.0.115",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.anthropic`, `AnthropicLanguageModel`, `AnthropicBatchLanguageModel`, `AnthropicTools`, `AnthropicTests.swift`, `AnthropicBatchV4UpstreamTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.anthropic`, `AnthropicLanguageModel`, `AnthropicBatchLanguageModel`, `AnthropicTools`, `AnthropicTests.swift`, `AnthropicBatchV4UpstreamTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-Y6lN45sqrbtGmETkFwf5vVknaJ860vS5UvHrPsWhKFfJt75xzDE954O8LaWXjjVvXtYJaPbwJJzoVFamXrfF8Q==",
-      "sourceRef": "npm:@ai-sdk/anthropic@4.0.111",
-      "testRef": "71aa4dd03a840c9a98bc7426402a96fb9fe147c2",
+      "archiveIntegrity": "sha512-nd/XnhfAjEYKOPICV+hZC0eUepfevSaMp9d7n90+Fc1KZomO/7gqafrowbmyTx2i29+8S4OTJNW8nNIxUG3keg==",
+      "sourceRef": "npm:@ai-sdk/anthropic@4.0.115",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
@@ -40,7 +40,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -63,7 +63,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Porting/map.json",
-      "sha256": "9f70c7f242c54720f8ba282d66635647b3247cc851a10661f14ff36392987f78"
+      "sha256": "bf0cd0ef9df8ceaf2ea3c6ce7cb3daf7b55d12e1663f0697c2c01c2491f8bb24"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/README.md",
@@ -83,7 +83,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Sources/SwiftAIAnthropic/AnthropicModels.swift",
-      "sha256": "f49398f776d7e754329d769c3deca6a759679653f29ae9292b3866a2e0b20ae3"
+      "sha256": "79d66d9e4700409caeb061dc7bf49c69dcdf95e6099c0645c9b5970247b44298"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Sources/SwiftAIAnthropic/AnthropicOptions.swift",
@@ -95,7 +95,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Sources/SwiftAIAnthropic/AnthropicProvider.swift",
-      "sha256": "07a73bcd2db47418d2976af93edb32717efaae32f158d4a901a6ae12db076d27"
+      "sha256": "d815b18ee3ea9299a35c782f63e5f847c36a4fe4c399da1beb778cc33187e548"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Sources/SwiftAIAnthropic/AnthropicSkills.swift",
@@ -103,7 +103,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Sources/SwiftAIAnthropic/AnthropicStreaming.swift",
-      "sha256": "2763041708d075c8649b635e48a0115553f7d173db4507ec06245a419555f904"
+      "sha256": "9c8f8d8110f4179aff9beae8fd4ef8012b755eb1720fd90275c175a57e95e8c5"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Sources/SwiftAIAnthropic/AnthropicStructuredOutputSchema.swift",
@@ -118,8 +118,12 @@
       "sha256": "dd20fae44ff0b754db859a51026b0710ddf71392ad233f8f0c28f14475d9a517"
     },
     {
+      "canonicalPath": "Packages/swift-ai-anthropic/Sources/SwiftAIAnthropic/PublishedModelCapabilities.swift",
+      "sha256": "864c000b7feda428046e57280cb0b22f6e12bb431ea904e32f6f3cafc45b89be"
+    },
+    {
       "canonicalPath": "Packages/swift-ai-anthropic/Tests/SwiftAIAnthropicTests/AnthropicBatchV4UpstreamTests.swift",
-      "sha256": "90e22509ffd7944a3e52641bb70456556ae7efce65771f2079ffac5eb197bc7f"
+      "sha256": "85642c76604e7d864f723f0978ec8302a3ef7b1fe7f5f8a8e640f74746ff76b7"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Tests/SwiftAIAnthropicTests/AnthropicCacheControlUpstreamParityTests.swift",
@@ -179,7 +183,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Tests/SwiftAIAnthropicTests/AnthropicStreamingUpstreamParityTests.swift",
-      "sha256": "51974a75921f6f7f5cc99e43b962d3ef876eecfd88c39c49996cb0ca59808e19"
+      "sha256": "902f76a9d39ca48fcddf08e6361e4d2d1db62d40df3992c3de92d9f5a9c15bc1"
     },
     {
       "canonicalPath": "Packages/swift-ai-anthropic/Tests/SwiftAIAnthropicTests/AnthropicStructuredOutputUpstreamParityTests.swift",
