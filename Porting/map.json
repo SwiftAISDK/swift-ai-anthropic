@@ -29,6 +29,7 @@
         "packages/anthropic/src/files/anthropic-files.test.ts",
         "packages/anthropic/src/has-circular-schema-reference.test.ts",
         "packages/anthropic/src/lazy-schemas.test.ts",
+        "packages/anthropic/src/map-anthropic-usage-iteration.test.ts",
         "packages/anthropic/src/sanitize-json-schema.test.ts",
         "packages/anthropic/src/skills/anthropic-skills.test.ts",
         "packages/anthropic/src/supports-native-structured-output-schema.test.ts",
@@ -62,10 +63,11 @@
       "Tests/SwiftAIAnthropicTests/AnthropicBatchV4UpstreamTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicCacheControlUpstreamParityTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicCallerMetadataUpstreamParityTests.swift",
+      "Tests/SwiftAIAnthropicTests/AnthropicDecisionReleaseTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicDeferredServerResultUpstreamTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicMidConversationSystemUpstreamTests.swift",
-      "Tests/SwiftAIAnthropicTests/AnthropicParityAuditTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicPDFAndCapabilitiesUpstreamParityTests.swift",
+      "Tests/SwiftAIAnthropicTests/AnthropicParityAuditTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicPromptConversionUpstreamParityTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicProviderExecutedAdvisorUpstreamParityTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicProviderExecutedCodeExecutionUpstreamParityTests.swift",
@@ -80,6 +82,7 @@
       "Tests/SwiftAIAnthropicTests/AnthropicTransformAndMetadataUpstreamParityTests.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicUpstreamParityTestSupport.swift",
       "Tests/SwiftAIAnthropicTests/AnthropicUsageUpstreamParityTests.swift",
+      "Tests/SwiftAIAnthropicTests/AnthropicWebAndAdvisorTests.swift",
       "Tests/SwiftAIAnthropicTests/FixtureDownloadTransport.swift",
       "Tests/SwiftAIAnthropicTests/TestSupport.swift",
       "Tests/SwiftAIAnthropicTests/Weekly20261101AuthTests.swift",
@@ -91,7 +94,11 @@
       "Tests/SwiftAIAnthropicTests/Weekly20261114ExtractionTests.swift",
       "Tests/SwiftAIAnthropicTests/WeeklyAnthropic20261023Tests.swift"
     ],
-    "resources": []
+    "resources": [
+      "Tests/SwiftAIAnthropicTests/Fixtures/anthropic-advisor-cache-1h.chunks.txt",
+      "Tests/SwiftAIAnthropicTests/Fixtures/anthropic-advisor-cache-1h.json",
+      "Tests/SwiftAIAnthropicTests/Fixtures/decision.json"
+    ]
   },
   "differences": [
     {

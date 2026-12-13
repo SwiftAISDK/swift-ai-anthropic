@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/anthropic",
-      "reviewedVersion": "4.0.115",
+      "reviewedVersion": "4.0.120",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.anthropic`, `AnthropicLanguageModel`, `AnthropicBatchLanguageModel`, `AnthropicTools`, `AnthropicTests.swift`, `AnthropicBatchV4UpstreamTests.swift`, `AnthropicBedrockUpstream202609Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-anthropic/Porting/upstream-tests.json and Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-nd/XnhfAjEYKOPICV+hZC0eUepfevSaMp9d7n90+Fc1KZomO/7gqafrowbmyTx2i29+8S4OTJNW8nNIxUG3keg==",
-      "sourceRef": "npm:@ai-sdk/anthropic@4.0.115",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-ogDHazz1BaSEmwfi5F+TQSIIPhSIKTZlljmG9+7hjCXkNgl2Ojyy5cwIwA2s8ma02piG2j7i9ljA7mQo9jzWqQ==",
+      "sourceRef": "npm:@ai-sdk/anthropic@4.0.120",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
@@ -17,7 +17,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Set allowed callers on six web search and fetch tools. Preserve cache writes and per-TTL counts in Messages, batch and streaming iteration metadata. Existing tool signatures remain available. An omitted caller list preserves the service default. Missing, malformed or all-zero TTL splits are omitted from normalized metadata. Raw usage is preserved."
     }
   ]
 }
